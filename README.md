@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec PIA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-pia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-pia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-pia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-pia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-pia?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 privacy impact assessments (évaluation des facteurs relatifs à la vie privée, EFVP) for [Laravel for Go](https://go.laravel.com): a project assessment (s. 3.3), one before communicating personal information outside Quebec (s. 17) or for research (s. 21). Score its risks (likelihood x impact, 1 to 3, LINDDUN threats) before and after the measures, record the person in charge's opinion, conclude on adequate protection outside Quebec, approve it and review it periodically. `Candidates` lists the [laravel-go-quebec-governance](https://github.com/jeffersongoncalves/laravel-go-quebec-governance) processing activities that likely need one.
 
 Go port of [jeffersongoncalves/laravel-quebec-pia](https://github.com/jeffersongoncalves/laravel-quebec-pia).
