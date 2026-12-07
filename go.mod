@@ -9,11 +9,6 @@ require (
 	go.laravel.com v0.2.0
 )
 
-replace (
-	github.com/jeffersongoncalves/laravel-go-quebec => ../laravel-go-quebec
-	github.com/jeffersongoncalves/laravel-go-quebec-governance => ../laravel-go-quebec-governance
-)
-
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect

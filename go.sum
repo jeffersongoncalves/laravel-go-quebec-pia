@@ -43,6 +43,10 @@ github.com/jackc/puddle/v2 v2.2.3 h1:f8HoREISb3l5eO9coPgK7U3hKLhWGokOFVcThl5jrao
 github.com/jackc/puddle/v2 v2.2.3/go.mod h1:vriiEXHvEE654aYKXXjOvZM39qJ0q+azkZFrfEOc3H4=
 github.com/jeffersongoncalves/laravel-go-privacy v0.1.0 h1:9EtzuVOqyq/2YMoIbHzHLPiTu7Q9uWwlTpa1GgwYzQI=
 github.com/jeffersongoncalves/laravel-go-privacy v0.1.0/go.mod h1:utAPaja8g4KyBYk/vMNUvWlXW/dLhSj7Z75jxe4ctdY=
+github.com/jeffersongoncalves/laravel-go-quebec v0.1.0 h1:OHQ3BSYJT6qjm9AoYLS/sw45v06wc3/Xgj+EF8+wA3E=
+github.com/jeffersongoncalves/laravel-go-quebec v0.1.0/go.mod h1:LrdB1J4A426cSN/DREj0MGkUTywcYGggVbhjEb7s/AI=
+github.com/jeffersongoncalves/laravel-go-quebec-governance v0.1.0 h1:4Uar7yY2nNdv7z+S3JgS0f3BzNRp3pcH2hKPBb8dfc8=
+github.com/jeffersongoncalves/laravel-go-quebec-governance v0.1.0/go.mod h1:LBpwSI0+IPiZgKfz4szjQKbUn+yNFs8RjKyLhGG4+V8=
 github.com/joho/godotenv v1.5.1 h1:7eLL/+HRGLY0ldzfGMeQkb7vMd0as4CfYvUVzLqw0N0=
 github.com/joho/godotenv v1.5.1/go.mod h1:f4LDr5Voq0i2e/R5DDNOoa2zzDfwtkZa6DnEwAbqwq4=
 github.com/klauspost/cpuid/v2 v2.4.0 h1:S6Hrbc7+ywsr0r+RLapfGBHfyefhCTwEh3A0tV913Dw=
